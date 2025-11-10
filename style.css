@@ -1,0 +1,40 @@
+html {
+    font-family: Inter;
+}
+
+/* Icon */
+#menu-toggle:checked ~ label .hamburger-icon {
+display: none;
+}
+#menu-toggle:checked ~ label .close-icon {
+display: block;
+}
+
+/* Overlay for left side */
+#menu-toggle:checked ~ .overlay {
+display: block;
+}
+
+/* Menu */
+#menu-toggle:checked ~ #navbar-default {
+display: block;
+}
+
+.mobile-overlay{
+background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Desktop style */
+@media (min-width: 768px) {
+    /* header image */
+    img[src*="image-web-3-mobile.jpg"] {
+      display: none;
+    }
+    img[src*="image-web-3-desktop.jpg"] {
+      display: block;
+    }
+
+    body {
+        margin: 0px 10%;
+    }
+  }
